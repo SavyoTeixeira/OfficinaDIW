@@ -1,0 +1,36 @@
+body{
+    background-color: gray;
+}
+.form{
+    border: 5px solid black;
+    width: 210px;
+    margin: 0 auto;
+    background-color: gray;
+    padding:  10px;
+}
+.but{
+    background-color: black;
+    width: 100px;
+    height: 50px;
+    font-family: Verdana;
+    font-weight: 900;
+    font-size: 12px;
+    color: rgb(255, 255, 255);
+}
+.txt{
+    width: 100px;
+    height: 50px;
+    font-family: Verdana;
+    font-weight: bold;
+    font-size: 20px;
+    color: black;
+}
+.result{
+    width: 100px;
+    height: 50px;
+    font-family: Verdana;
+    font-weight: bold;
+    font-size: 20px;
+    color: black;
+    background-color: whitesmoke;
+}
